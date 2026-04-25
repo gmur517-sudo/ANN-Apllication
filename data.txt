@@ -1,0 +1,137 @@
+==============================================================
+PAKISTANI BANKING KNOWLEDGE BASE
+RAG Dataset for BS Mathematics FYP
+==============================================================
+
+SECTION 1: ACCOUNT OPENING IN PAKISTAN
+
+To open a bank account in Pakistan, you need to visit your nearest bank branch or use the bank's mobile application. The basic requirements include a valid CNIC (Computerized National Identity Card) or NICOP for overseas Pakistanis, one passport-sized photograph, and an initial deposit amount which varies by account type. Most major banks including HBL, UBL, MCB, and Meezan Bank offer digital account opening through their mobile apps.
+
+For a basic savings account, the minimum initial deposit is usually between PKR 500 to PKR 5,000 depending on the bank. Current accounts typically require a higher initial deposit of PKR 10,000 to PKR 25,000. Some banks offer zero-balance accounts under the State Bank of Pakistan's financial inclusion policy called Asaan Account.
+
+The Asaan Account (Easy Account) is a simplified bank account introduced by the State Bank of Pakistan to promote financial inclusion. It can be opened with just a CNIC and requires no minimum balance. It is available at all scheduled banks in Pakistan and allows basic banking services including deposits, withdrawals, and funds transfers up to specific limits.
+
+SECTION 2: SAVINGS ACCOUNTS
+
+Savings accounts in Pakistan are offered by both conventional and Islamic banks. Conventional savings accounts earn interest (also called profit in Islamic banking context), while Islamic savings accounts earn profit through Shariah-compliant mechanisms like Mudarabah.
+
+HBL (Habib Bank Limited) offers savings accounts with profit rates that vary based on account balance tiers. Higher balances earn higher profit rates. HBL's Basic Banking Account (BBA) has no minimum balance requirement and is designed for low-income customers.
+
+UBL (United Bank Limited) provides savings accounts including the UBL Uniflex account which offers tiered profit rates. UBL also offers the UBL Wiz account, a digital savings account accessible through smartphones.
+
+MCB Bank offers the MCB Smart Savings Account and MCB Value Saver Account. The profit rates are revised quarterly based on the State Bank of Pakistan's policy rate.
+
+Meezan Bank, Pakistan's largest Islamic bank, offers the Meezan Bachat Account which operates on the Mudarabah principle. Profit is distributed monthly and the rate depends on the bank's overall performance and investment returns. Meezan Bank's savings accounts are Riba-free (interest-free) and compliant with Islamic Shariah law.
+
+National Savings (Pakistan Post Office) offers several savings schemes including Regular Income Certificates, Special Savings Certificates, Defense Savings Certificates, and Bahbood Savings Certificates (for senior citizens and widows). These are government-backed and considered very safe investments.
+
+SECTION 3: LOANS AND FINANCING
+
+Personal Loans: Pakistani banks offer personal loans for various purposes. HBL personal loans range from PKR 25,000 to PKR 2,000,000. The interest rate ranges from 18% to 24% per annum. Loan tenure can be 1 to 5 years. Requirements include CNIC, salary slips, bank statement for 6 months, and employment letter.
+
+Home Loans (Housing Finance): The Mera Pakistan Mera Ghar scheme is a government-backed subsidized home loan program. Individuals can borrow up to PKR 10 million at subsidized rates as low as 5% per annum. Banks participating include HBL, UBL, MCB, Allied Bank, and others. The loan tenure can extend up to 20 years.
+
+Car Loans / Auto Finance: Banks offer financing for new and used vehicles. Typically the down payment is 20-30% of the vehicle price. Loan tenure ranges from 1 to 7 years. Major banks like HBL, MCB, Allied Bank, and Askari Bank offer competitive auto finance rates. Islamic banks like Meezan Bank offer Diminishing Musharakah-based car financing which is Shariah-compliant.
+
+Business Loans: SME (Small and Medium Enterprise) financing is available through most banks. The State Bank of Pakistan has various refinancing schemes to encourage SME lending. Running finance, term finance, and trade finance are common business loan products.
+
+Agricultural Loans: The Agricultural Development Bank of Pakistan (Zarai Taraqiati Bank Limited - ZTBL) specializes in agricultural financing. Commercial banks also offer Kisan (farmer) cards and agricultural loans to support the farming sector.
+
+SECTION 4: CREDIT AND DEBIT CARDS
+
+Debit Cards: All bank accounts come with a Visa or Mastercard debit card. These can be used for ATM withdrawals, point-of-sale purchases, and online transactions. UnionPay cards are also offered by some banks for use in China and associated markets.
+
+Credit Cards: Available to salaried individuals and self-employed persons meeting minimum income criteria. HBL credit cards include the HBL Visa Classic, Gold, Platinum, and World Elite. Annual fees range from PKR 1,500 to PKR 10,000. Credit limits depend on income and credit history.
+
+Islamic Credit Cards: Meezan Bank offers the Meezan Visa Card which is Pakistan's first Shariah-compliant credit card. It uses the Tawarruq mechanism and does not charge conventional interest. Bank Alfalah also offers Islamic credit cards.
+
+SECTION 5: ISLAMIC BANKING IN PAKISTAN
+
+Islamic banking operates on the principle of profit-and-loss sharing and prohibits Riba (interest). Pakistan has a growing Islamic banking sector supervised by the State Bank of Pakistan's Islamic Banking Department.
+
+Key Islamic banking products:
+- Murabaha: Cost-plus financing used for commodity and trade finance
+- Ijarah: Islamic leasing, used for car and equipment financing
+- Mudarabah: Profit-sharing investment, used in savings accounts
+- Musharakah: Joint venture partnership, used in business and housing finance
+- Diminishing Musharakah: Used in home and car financing where the bank's share decreases over time
+- Sukuks: Islamic bonds, alternative to conventional government bonds
+
+Major Islamic banks in Pakistan include Meezan Bank (largest), Bank Alfalah Islamic, HBL Islamic, Dubai Islamic Bank Pakistan, and MCB Islamic.
+
+The State Bank of Pakistan has set a target to increase Islamic banking's share to 35% of total banking by 2025. As of 2023, Islamic banking represents over 20% of Pakistan's total banking assets.
+
+SECTION 6: LOCKERS AND SAFE DEPOSIT
+
+Bank lockers (safe deposit boxes) are available at most bank branches. They come in small, medium, and large sizes. Annual rental charges vary by bank and size, typically ranging from PKR 2,000 to PKR 15,000 per year. To rent a locker, you need a bank account with that bank, CNIC, and signature on the locker agreement. Access is available during banking hours. Banks are not liable for the contents of lockers.
+
+SECTION 7: INSURANCE PRODUCTS
+
+Banks in Pakistan offer Bancassurance products (insurance sold through bank channels). Common products include:
+- Life insurance / Takaful (Islamic insurance)
+- Health insurance
+- Home insurance
+- Vehicle insurance (in partnership with insurance companies)
+
+Major partners include State Life Insurance Corporation, EFU Life, Jubilee Life, and for Islamic products, Pak-Qatar Takaful and Salama Takaful.
+
+SECTION 8: INVESTMENT PRODUCTS
+
+Mutual Funds: Banks offer mutual fund investment through their branches or digital platforms. Types include equity funds (shares), income funds (bonds/sukuk), money market funds, and balanced funds. NAFA, UBL Fund Managers, HBL Asset Management, and Meezan Asset Management are major fund managers.
+
+Treasury Bills (T-Bills): Short-term government securities with maturities of 3, 6, or 12 months. Sold through banks and accessible to retail investors via bank accounts.
+
+Pakistan Investment Bonds (PIBs): Long-term government bonds with maturities of 3, 5, 10, 15, 20, and 30 years. Offer fixed coupon rates and are considered low-risk investments.
+
+Prize Bonds: Issued by the National Savings of Pakistan. Available in denominations from PKR 200 to PKR 40,000. Prize draws are held quarterly and winners receive cash prizes. Principal is fully refundable at any time.
+
+SECTION 9: DIGITAL BANKING
+
+Mobile Banking: All major banks have mobile banking apps. HBL Mobile, UBL Digital, MCB Mobile, Meezan Bank's M-Meezan are leading apps. Features include fund transfer, bill payment, mobile top-up, account statements, and more.
+
+Internet Banking: Available through bank websites for personal and corporate customers.
+
+Raast: Pakistan's first instant payment system launched by the State Bank of Pakistan. Enables real-time person-to-person (P2P) and person-to-merchant (P2M) payments using bank account numbers or mobile numbers (aliases). Available through all major banks and payment apps.
+
+JazzCash and Easypaisa: Mobile wallet services integrated with banking. Allow users to send/receive money, pay bills, and access financial services without a traditional bank account.
+
+SECTION 10: ROSHAN DIGITAL ACCOUNT (RDA)
+
+Roshan Digital Account is a special account for Pakistani diaspora (overseas Pakistanis). It was launched by the State Bank of Pakistan in 2020. It allows Pakistanis living abroad to open and operate bank accounts digitally without visiting a branch in Pakistan. Features include: Naya Pakistan Certificate investments, investment in stock market, remittances, home financing (Roshan Apna Ghar), and foreign currency accounts.
+
+Banks offering RDA include HBL, UBL, MCB, Allied Bank, Meezan Bank, Bank Alfalah, and others. Profit rates on Naya Pakistan Certificates are competitive with international rates and available in USD, GBP, EUR, and PKR. Since its launch, RDA has attracted billions of dollars in inflows.
+
+SECTION 11: STATE BANK OF PAKISTAN REGULATIONS
+
+The State Bank of Pakistan (SBP) is the central bank and regulator of Pakistan's banking system. Key regulatory frameworks include:
+- Banking Companies Ordinance 1962
+- Prudential Regulations for banks
+- Anti-Money Laundering/Combating Financing of Terrorism (AML/CFT) requirements
+- Foreign Exchange Regulations
+- Consumer Protection Framework
+
+CNIC verification is mandatory for all banking transactions above PKR 50,000. Banks are required to conduct KYC (Know Your Customer) and CDD (Customer Due Diligence) for all account holders.
+
+SECTION 12: FOREIGN CURRENCY ACCOUNTS
+
+Pakistani residents and non-residents can open Foreign Currency Accounts (FCAs) in USD, GBP, EUR, AED, SAR, and other currencies. These accounts offer protection against currency devaluation. Profit rates on foreign currency accounts are linked to LIBOR/SOFR rates. Repatriation of funds is allowed subject to SBP regulations.
+
+SECTION 13: MICROFINANCE BANKING
+
+Pakistan has an active microfinance sector to serve the unbanked and underbanked population. Major microfinance banks include Khushhali Bank, HBL Microfinance, NRSP Bank, and U Microfinance Bank. They offer small loans, savings accounts, and insurance products to low-income individuals and micro-enterprises.
+
+SECTION 14: BRANCH BANKING AND ATM NETWORK
+
+HBL has the largest ATM network in Pakistan with over 2,000 ATMs. UBL, MCB, and Allied Bank also have extensive ATM networks. 1-Link is the national ATM switch that connects ATMs of different banks, allowing interbank ATM withdrawals (a fee applies). ATM withdrawal limits are typically PKR 25,000 to PKR 50,000 per transaction and up to PKR 100,000 to PKR 500,000 per day.
+
+SECTION 15: BANK ALFALAH PRODUCTS AND SERVICES
+
+Bank Alfalah is one of Pakistan's leading commercial banks. It offers a full range of banking services including conventional and Islamic banking windows. Bank Alfalah's Alfa Mobile App is highly rated for its user experience. The bank offers the Alfalah Asaan Digital Account which can be opened through the app using a CNIC. Bank Alfalah also offers the PayPak debit card, Pakistan's first domestic payment scheme card.
+
+SECTION 16: NATIONAL BANK OF PAKISTAN (NBP)
+
+National Bank of Pakistan is the largest government-owned bank. It handles government accounts and payments. NBP offers NBP Advance Salary loans for government employees. The bank also handles pension payments for government retirees. NBP has branches in major international financial centers.
+
+SECTION 17: CREDIT INFORMATION AND CREDIT SCORE
+
+The Credit Bureau of Pakistan operates under the SBP's umbrella. Pakistan Credit Rating Agency (PACRA) and JCR-VIS rate banks and financial institutions. eCIB (Electronic Credit Information Bureau) maintained by SBP contains credit history of all borrowers. Banks check eCIB before approving any loan. A clean credit history is essential for loan approval.

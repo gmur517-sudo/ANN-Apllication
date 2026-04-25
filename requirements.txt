@@ -1,0 +1,21 @@
+# ============================================================
+# requirements.txt — Pakistani Banking RAG Chatbot
+# Compatible with: Hugging Face Spaces (CPU), Chromebook
+# ============================================================
+
+# Core ML & NLP
+sentence-transformers==2.7.0
+transformers==4.40.0
+torch==2.2.2
+tokenizers==0.19.1
+
+# Vector Search
+faiss-cpu==1.8.0
+
+# Web Interface
+gradio==4.31.0
+
+# Utilities
+numpy==1.26.4
+huggingface-hub==0.23.0
+accelerate==0.30.0
